@@ -1,0 +1,39 @@
+John Doe
+Senior Java Developer
+Email: john.doe@email.com
+Phone: (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Experienced Senior Java Developer with 7 years of enterprise application development. 
+Expert in Spring Boot microservices architecture and cloud-native applications.
+
+TECHNICAL SKILLS
+- Programming: Java 11/17, Spring Boot, Spring Cloud
+- Architecture: Microservices, REST APIs, Event-driven design
+- Cloud: AWS (EC2, S3, Lambda, RDS), Azure basics
+- Databases: PostgreSQL, MySQL, MongoDB
+- Tools: Docker, Git, Maven, Jenkins
+- Methodologies: Agile, Scrum, TDD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Java Developer | Tech Corp Inc. | 2019 - Present
+- Designed and implemented 15+ microservices using Spring Boot
+- Migrated monolithic application to microservices architecture
+- Reduced API response time by 40% through optimization
+- Led team of 4 junior developers
+- Implemented CI/CD pipelines using Jenkins and Docker
+
+Java Developer | Software Solutions Ltd. | 2017 - 2019
+- Developed REST APIs serving 100K+ daily requests
+- Built real-time data processing system with Spring Integration
+- Worked with AWS services (EC2, S3, RDS)
+- Participated in code reviews and Agile ceremonies
+
+EDUCATION
+Bachelor of Science in Computer Science
+Stanford University, 2017
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Oracle Certified Java Programmer

@@ -1,0 +1,37 @@
+Jane Smith
+Software Engineer
+Email: jane.smith@email.com
+Phone: (555) 987-6543
+
+PROFESSIONAL SUMMARY
+Mid-level Software Engineer with 3 years of experience in full-stack development.
+Strong Python background with growing Java experience.
+
+TECHNICAL SKILLS
+- Programming: Python, Java (basic), JavaScript
+- Frameworks: Flask, Django, Node.js
+- Databases: PostgreSQL, MongoDB
+- Tools: Docker, Git, Postman
+- Cloud: Basic AWS knowledge
+
+PROFESSIONAL EXPERIENCE
+
+Software Engineer | StartupXYZ | 2021 - Present
+- Developed Python-based REST APIs using Flask
+- Built data processing pipelines with Pandas
+- Containerized applications using Docker
+- Worked with PostgreSQL databases
+- Participated in Agile sprints
+
+Junior Developer | WebDev Co. | 2020 - 2021
+- Created web applications using Django
+- Built RESTful services
+- Worked with MongoDB
+- Basic Java programming for backend services
+
+EDUCATION
+Bachelor of Science in Software Engineering
+MIT, 2020
+
+CERTIFICATIONS
+- Python Developer Certification
